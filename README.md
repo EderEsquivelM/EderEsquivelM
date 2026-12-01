@@ -30,9 +30,7 @@ I'm , a Computer Science student passionate about backend development, software 
 ![Postman](https://img.shields.io/badge/postman-%23FF6C37.svg?style=for-the-badge&logo=postman&logoColor=white)
 
 ## 📊 GitHub Stats
-![Eder's GitHub Stats](https://github-readme-stats-eight-theta.vercel.app/api?username=EderEsquivelM&theme=dracula)
-
-![Top Languages](https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=EderEsquivelM&layout=compact&theme=dracula)
+[![GitHubCard](https://githubcard.com/EderEsquivelM.svg)](https://githubcard.com/EderEsquivelM/card?utm_source=github&utm_medium=readme)
 
 ## 🌱 Currently Learning
 - Angular
