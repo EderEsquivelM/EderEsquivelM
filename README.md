@@ -35,5 +35,4 @@ I'm , a Computer Science student passionate about backend development, software 
 ![Top Languages](https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=EderEsquivelM&layout=compact&theme=dracula)
 
 ## 🌱 Currently Learning
-- JavaScript
-- React 
+- Angular
