@@ -30,7 +30,6 @@ I'm , a Computer Science student passionate about backend development, software 
 ![Postman](https://img.shields.io/badge/postman-%23FF6C37.svg?style=for-the-badge&logo=postman&logoColor=white)
 
 ## 📊 GitHub Stats
-[[![GitHubCard](https://githubcard.com/EderEsquivelM.svg)](https://githubcard.com/EderEsquivelM/card?utm_source=github&utm_medium=readme)](https://githubcard.com/EderEsquivelM.svg?d=aEapQa-nWfrc)
-
+[![EderEsquivelM's GitHubCard](https://githubcard.com/EderEsquivelM.svg?d=aEapQa-nWfrc)](https://githubcard.com/EderEsquivelM/card?utm_source=github&utm_medium=readme)
 ## 🌱 Currently Learning
 - Angular
